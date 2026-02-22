@@ -1,0 +1,14 @@
+# Auto detect text files and normalize line endings to LF
+* text=auto
+
+# Shell scripts
+*.sh text eol=lf
+install.sh text eol=lf
+uninstall.sh text eol=lf
+
+# Python
+*.py text eol=lf
+
+# Documentation
+*.md text eol=lf
+*.md diff=markdown
